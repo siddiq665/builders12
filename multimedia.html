@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia | MODERN CONSTRUCTERS</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="scrolled">
+        <a href="index.html" class="logo">MODERN <span style="color:white">CONSTRUCTERS</span></a>
+        <div class="mobile-toggle"><i class="fas fa-bars"></i></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="multimedia.html" class="active">Multimedia</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" style="height: 40vh; background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&q=80&w=2071');">
+        <div class="hero-content">
+            <h1>Immersive Experience</h1>
+            <p>Go behind the scenes of our largest engineering projects.</p>
+        </div>
+    </header>
+
+    <section id="multimedia-content">
+        <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap:3rem;">
+            <div>
+                <h3 style="margin-bottom:1rem; color:var(--gold);">Featured Project Documentary</h3>
+                <div class="video-container glass">
+                    <iframe src="https://www.youtube.com/embed/S2pX934q560" title="Architecture Documentary" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <p style="margin-top:1rem; color:var(--metallic-silver);">A deep dive into the engineering challenges of building the Millennium Bridge.</p>
+            </div>
+            <div>
+                <h3 style="margin-bottom:1rem; color:var(--gold);">Site Progress Brief (Audio)</h3>
+                <div class="glass" style="padding:2rem;">
+                    <p>Listen to the latest quarterly update from our Chief Engineer.</p>
+                    <audio controls class="audio-player">
+                        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                </div>
+                <h3 style="margin:2rem 0 1rem; color:var(--gold);">Aerial Drone Footage</h3>
+                <video controls width="100%" class="glass" style="border-radius:12px;">
+                    <source src="https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-a-metropolis-at-night-42023-large.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <section style="background:var(--steel-gray);">
+        <h2 class="section-title">Cinematic Gallery</h2>
+        <div class="project-showcase">
+            <div class="project-item"><img src="https://images.unsplash.com/photo-1481277542470-605612bd2d61?auto=format&fit=crop&q=80&w=1000" alt="Cinematic"></div>
+            <div class="project-item"><img src="https://images.unsplash.com/photo-1511871893393-82e9c16b81e3?auto=format&fit=crop&q=80&w=1000" alt="Cinematic"></div>
+            <div class="project-item"><img src="https://images.unsplash.com/photo-1449156001935-d2860525760b?auto=format&fit=crop&q=80&w=1000" alt="Cinematic"></div>
+        </div>
+    </section>
+
+    <footer><div class="copyright">&copy; 2026 MODERN CONSTRUCTERS.</div></footer>
+
+    <script src="/src/script.js"></script>
+</body>
+</html>

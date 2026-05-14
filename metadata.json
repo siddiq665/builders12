@@ -1,0 +1,8 @@
+{
+  "name": "MODERN CONSTRUCTERS",
+  "description": "A premium, dark industrial construction and architecture company website with glassmorphism UI, neon accents, and cinematic visuals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
